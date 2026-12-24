@@ -53,7 +53,7 @@ project scope, financial metrics and investigation questions.
 
 - [Analysis Brief](01-business-understanding/Northline_Analysis_Brief.pdf)
 - [Financial Metric Dictionary](01-business-understanding/Financial_Metric_Dictionary.pdf)
-- [Business Questions](01-business-understanding/Business_Questions.md)
+- [Business Questions](01-business-understanding/Business_Questions)
 
 ## Author
 
