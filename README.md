@@ -76,7 +76,7 @@ project scope, financial metrics and investigation questions.
 
 ## Key Performance Indicators
 | Indicator|
-|---------:|
+|----------|
 | Gross sales |
 | Total discounts |
 | Total returns |
