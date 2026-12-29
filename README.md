@@ -55,6 +55,28 @@ project scope, financial metrics and investigation questions.
 - [Financial Metric Dictionary](01-business-understanding/Financial_Metric_Dictionary.pdf)
 - [Business_questions](01-business-understanding/Business_questions)
 
+## Phase 2 - Data Acquisition and Understanding
+
+This phase involves documenting primary and foreign keys and establishing table
+relationships for the Northline database. This is a must-complete procedure before
+uploading the data to PostgreSQL.
+
+### Dataset Overview
+
+| Metric | Value |
+| Total Tables |
+| Total Records |
+| Customer Orders | 
+| Unique Products |
+| Physical Stores |
+| Sales Channels |
+| Analysis Period | 
+
+### Documentation
+
+- [Dataset Familiarization](02-dataset-documentation/Dataset_Familiarization.pdf)
+- [Database Structure and Table Relationships](02-dataset-documentation/Database_Structure_and_Table_Relationships.pdf)
+
 ## Author
 
 Nicolas Carvalho
