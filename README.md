@@ -24,7 +24,8 @@ revenue and determine whether our situation is problematic and needs further act
 
 ## Tools and Technologies
 
-| Tool | Purpose | 
+| Tool | Purpose |
+|------|--------:|
 | Google Sheets | Data examination |
 | Google Docs | Documentation |
 | dbdiagram.io | Table relationship coding/mapping |
@@ -46,6 +47,7 @@ revenue and determine whether our situation is problematic and needs further act
 ## Project Progress
 
 | Phase | Title | Status |
+|-------|-------|-------:|
 | 01 | Business Understanding | Complete |
 | 02 | Data Acquisition and Understanding | In-Progress |
 
@@ -73,7 +75,8 @@ project scope, financial metrics and investigation questions.
 - Marketing expenditure and effectiveness
 
 ## Key Performance Indicators
-
+| Indicator|
+|---------:|
 | Gross sales |
 | Total discounts |
 | Total returns |
@@ -103,6 +106,7 @@ uploading the data to PostgreSQL.
 ### Dataset Overview
 
 | Metric | Value |
+|--------|------:|
 | Total Tables | 12 |
 | Total Records | 
 | Customer Orders | 
@@ -113,6 +117,8 @@ uploading the data to PostgreSQL.
 
 ## Database Structure
 
+| Database Component | Total |
+|--------------------|------:|
 | Tables | 12 |
 | Primary Keys | 12 |
 | Foreign Keys | 12 |
