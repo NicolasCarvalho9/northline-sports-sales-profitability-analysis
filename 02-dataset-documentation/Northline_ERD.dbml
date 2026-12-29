@@ -1,0 +1,92 @@
+Table customers {
+  customer_id integer [pk, not null]
+  province text [not null]
+}
+
+Table categories {
+  category_id integer [pk, not null]
+  category_name text [not null]
+}
+
+Table suppliers {
+  supplier_id integer [pk, not null]
+  supplier_name text [not null]
+}
+
+Table stores {
+  store_id integer [pk, not null]
+  city text [not null]
+  province text [not null]
+}
+
+Table promotions {
+  promotion_id integer [pk, not null]
+  campaign text [not null]
+  start_date date [not null]
+  end_date date [not null]
+  discount_pct integer [not null]
+}
+
+Table employees {
+  employee_id integer [pk, not null]
+  store_id integer [not null, ref: > stores.store_id]
+  role text [not null]
+}
+
+Table products {
+  product_id integer [pk, not null]
+  category_id integer [not null, ref: > categories.category_id]
+  supplier_id integer [not null, ref: > suppliers.supplier_id]
+  product_name text [not null]
+}
+
+Table orders {
+  order_id integer [pk, not null]
+  order_date date [not null]
+  customer_id integer [not null, ref: > customers.customer_id]
+  channel text [not null]
+  store_id integer [ref: >? stores.store_id]
+  employee_id integer [ref: >? employees.employee_id]
+}
+
+Table order_items {
+  order_item_id integer [pk, not null]
+  order_id integer [not null, ref: > orders.order_id]
+  product_id integer [not null, ref: > products.product_id]
+  quantity integer [not null]
+  original_unit_price numeric(12,2) [not null]
+  paid_unit_price numeric(12,2) [not null]
+  unit_cost numeric(12,2) [not null]
+  promotion_id integer [ref: >? promotions.promotion_id]
+}
+
+Table returns {
+  return_id integer [pk, not null]
+  order_item_id integer [not null, ref: > order_items.order_item_id]
+  return_date date [not null]
+  quantity_returned integer [not null]
+  refund_amount numeric(12,2) [not null]
+  units_restocked integer [not null]
+  reason text [not null]
+}
+
+Table inventory {
+  snapshot_date date [not null]
+  store_id integer [not null, ref: > stores.store_id]
+  product_id integer [not null, ref: > products.product_id]
+  units_on_hand integer [not null]
+
+  indexes {
+    (product_id, store_id, snapshot_date) [pk]
+  }
+}
+
+Table sales_targets {
+  month_start date [not null]
+  channel text [not null]
+  target_net_sales numeric(12,2) [not null]
+
+  indexes {
+    (month_start, channel) [pk]
+  }
+}
