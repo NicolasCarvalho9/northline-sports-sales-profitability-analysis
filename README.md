@@ -125,7 +125,7 @@ uploading the data to PostgreSQL.
 The following relationship diagram was created inside dbdiagram.io 
 using DBLM to define the structure of the Northline Sports database.
 
-![Northline Sports Table Relationship Diagram](02-dataset-documentation/Northline_ERD_1.png)
+![Northline Sports Table Relationship Diagram](02-dataset-documentation/Northline_ERD.png)
 
 
 ### Documentation
@@ -133,7 +133,7 @@ using DBLM to define the structure of the Northline Sports database.
 - [Dataset Familiarization](02-dataset-documentation/Dataset_Familiarization.pdf)
 - [Database Structure and Table Relationships](02-dataset-documentation/Database_Structure_and_Table_Relationships.pdf)
 - [DBML Code](02-dataset-documentation/Northline_ERD.dbml)
-- [Northline Sports Table Relationship Diagram (PDF)](02-dataset-documentation/Northline_ERD_0.pdf) 
+- [Northline Sports Table Relationship Diagram (PDF)](02-dataset-documentation/Northline_ERD.pdf) 
 
 ## Author
 
